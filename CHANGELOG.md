@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.0 (unreleased)
+## 0.1.0 — 2026-12-15
 
 First public version.
 
@@ -24,3 +24,4 @@ First public version.
 - IPC-D-356 test netlist, included in every fabrication package.
 - Local-first storage with autosave, files, version history and offline
   support; command palette and rebindable shortcuts; light and dark themes.
+- DXF export of the board outline and drill holes (Export → Board Outline and Drills (DXF)) for enclosure and mechanical CAD.

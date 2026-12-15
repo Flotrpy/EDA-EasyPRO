@@ -1614,6 +1614,18 @@ pub fn export_assembly(app: &AppState) {
     }
 }
 
+pub fn export_dxf(app: &AppState) {
+    let dxf = with_board(app, |b, lib| easypro_export::dxf::board_dxf(&b.pcb, lib)).flatten();
+    match dxf {
+        Some(text) => {
+            let name = format!("{}-outline.dxf", file_base(app));
+            js::download(&name, text.as_bytes(), "application/dxf");
+            app.ok(format!("Exported {name}"));
+        }
+        None => app.warn("Draw a board outline first (Route → Board Outline)."),
+    }
+}
+
 pub fn export_json(app: &AppState) {
     let json = app.project.with_untracked(|p| p.to_json());
     js::download(

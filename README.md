@@ -32,7 +32,8 @@ vendor lock-in.
 - **Fabrication**: Gerber X2, Excellon drill, BOM and pick-and-place CSV,
   zipped with the naming each fab expects (JLCPCB, PCBWay, OSH Park,
   Eurocircuits, generic), plus an IPC-D-356 netlist for electrical test.
-  Also assembly drawings, SVG, KiCad and CSV netlists, and STL of the board.
+  Also assembly drawings, SVG, KiCad and CSV netlists, STL of the board, and a DXF
+  of the outline and drills for enclosure design.
 - **Your data stays yours**: autosave to the browser, real files with Ctrl+S,
   version history, offline support. Nothing is uploaded.
 - **Quick to drive**: Ctrl+K command palette, single-key tools (W wire/track,
