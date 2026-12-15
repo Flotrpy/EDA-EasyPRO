@@ -101,6 +101,10 @@ fabs use to electrically test bare boards; **Export → IPC-D-356 Test
 Netlist** saves it on its own. **Design → Bill of Materials** lists grouped parts and lets
 you fill in MPN and LCSC numbers for assembly.
 
+For enclosure and mechanical design, **Export → Board Outline and Drills (DXF)**
+saves the board outline (layer `BOARD_OUTLINE`) and every drilled hole as a circle
+(layer `DRILL`) in millimetres. It asks for an outline first if the board has none.
+
 ## Shortcuts
 
 See [SHORTCUTS.md](SHORTCUTS.md), or press **?** in the app. Every shortcut

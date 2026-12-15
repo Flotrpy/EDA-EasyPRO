@@ -6,6 +6,7 @@
 pub mod assembly;
 pub mod bom;
 pub mod drill;
+pub mod dxf;
 pub mod fab;
 pub mod gerber;
 pub mod ipc356;

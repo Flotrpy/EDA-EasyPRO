@@ -180,6 +180,7 @@ pub static COMMANDS: &[Command] = &[
     cmd!("export.cpl", "Pick and Place (CSV)", "Export", "", Doc, "cpl", a::export_cpl),
     cmd!("export.netlist", "KiCad Netlist (.net)", "Export", "", Doc, "schematic", a::export_netlist),
     cmd!("export.assembly", "Assembly Drawings (SVG, top and bottom)", "Export", "", Doc, "board", a::export_assembly),
+    cmd!("export.dxf", "Board Outline and Drills (DXF)", "Export", "", Doc, "board", a::export_dxf),
     cmd!("export.csv_netlist", "Netlist (CSV)", "Export", "", Doc, "list", a::export_csv_netlist),
     cmd!("export.ipc356", "IPC-D-356 Test Netlist (.ipc)", "Export", "", Doc, "list", a::export_ipc356),
     cmd!("export.svg", "SVG of Current View", "Export", "", Canvas, "download", a::export_svg),
